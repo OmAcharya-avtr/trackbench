@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "TrackBench"
+abstract: "PAT simulation suite — spiral/raster acquisition scans, uncertainty cone, coarse/fine tracking loops, gimbal dynamics, jitter injection; RL reacquisition policy benchmarked against PID/LQR baselines."
+type: software
+authors:
+  - family-names: "Acharya"
+    given-names: "Om"
+    alias: "OmAcharya-avtr"
+repository-code: "https://github.com/OmAcharya-avtr/trackbench"
+license: "AGPL-3.0"
+version: "0.1.0"
+date-released: "2026-08-30"
+keywords:
+  - aerospace
+  - pointing-acquisition-tracking
